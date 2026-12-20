@@ -17,7 +17,7 @@
         "@react-three/fiber": "^9.8.2",
         "d3": "^7.9.0",
         "lucide-react": "^1.64.0",
-        "motion": "^14.8.0",
+        "motion": "^15.0.0",
         "react": "19",
         "react-dom": "19",
         "three": "^0.186.1"
